@@ -1,0 +1,208 @@
+/* 🌐 General Reset */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* =====================
+   🔑 LOGIN PAGE
+===================== */
+.login-container {
+  width: 400px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.login-container h1 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.login-container input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.login-container input:focus {
+  border-color: #2ecc71;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-container button:hover {
+  background: #2980b9;
+  transform: scale(1.05);
+}
+
+/* =====================
+   📋 TODO PAGE
+===================== */
+.todo-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 450px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Banner / Header */
+header.banner {
+  background: #2ecc71;
+  color: #fff;
+  padding: 15px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+header .nav-btn {
+  background: #fff;
+  color: #2ecc71;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+header .nav-btn:hover {
+  background: #27ae60;
+  color: #fff;
+}
+
+/* Task input fields */
+.task-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.task-inputs input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.task-inputs input:focus {
+  border-color: #2ecc71;
+  outline: none;
+}
+.task-inputs .add-btn {
+  background: #2ecc71;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.task-inputs .add-btn:hover {
+  background: #27ae60;
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.task-item {
+  background: #f7f9fa;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+.task-item:hover {
+  background: #eef7f0;
+}
+
+/* Task text */
+.task-item span {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Buttons inside tasks */
+.task-item button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.task-item button:hover {
+  opacity: 0.85;
+}
+
+/* ✅ Finish Button */
+.task-item button.finish-btn {
+  background: #3498db;
+  color: #fff;
+}
+.task-item button.finish-btn:hover {
+  background: #2980b9;
+}
+
+/* ❌ Delete Button */
+.task-item button.delete-btn {
+  background: #e74c3c;
+  color: #fff;
+}
+.task-item button.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
